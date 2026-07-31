@@ -1,0 +1,37 @@
+[
+  {
+    "id": "14eebf08-ac68-4dfb-8282-4120879fdc0f",
+    "title": "Bus ticket",
+    "amount": 2.0,
+    "category": "Transport",
+    "date": "2026-07-31"
+  },
+  {
+    "id": "10ceda1e-f633-4f76-a330-9df7fb072e6c",
+    "title": "Grocery shopping",
+    "amount": 62.3,
+    "category": "Food",
+    "date": "2026-07-28"
+  },
+  {
+    "id": "1b6a7c63-24da-4466-9ba8-64ba24211a53",
+    "title": "Movie night",
+    "amount": 15.0,
+    "category": "Entertainment",
+    "date": "2026-07-29"
+  },
+  {
+    "id": "fa6d8582-f9eb-49e2-b496-9f594f5ee527",
+    "title": "Electricity bill",
+    "amount": 88.75,
+    "category": "Utilities",
+    "date": "2026-07-15"
+  },
+  {
+    "id": "bfe0df76-a911-4123-8c2b-c3b6e044beba",
+    "title": "Gym membership",
+    "amount": 30.0,
+    "category": "Health",
+    "date": "2026-07-01"
+  }
+]
